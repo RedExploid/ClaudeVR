@@ -1,0 +1,52 @@
+plugins {
+    id "com.android.application" version "8.9.1"
+}
+
+android {
+    namespace "app.atajo.claude"
+    compileSdk 36
+    defaultConfig {
+        applicationId "app.atajo.claude"
+        minSdk 32
+        targetSdk 34
+        versionCode 2
+        versionName "2.0"
+        buildConfigField "String", "HOME", "\"https://claude.ai/new\""
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    signingConfigs {
+        release {
+            storeFile file(System.getenv("CLAVE_KEYSTORE") ?: "firma.keystore")
+            storePassword System.getenv("CLAVE_CONTRASENA")
+            keyAlias System.getenv("CLAVE_ALIAS") ?: "fogata"
+            keyPassword System.getenv("CLAVE_CONTRASENA")
+        }
+    }
+    buildFeatures { buildConfig true }
+    buildTypes {
+        debug {
+            // Para probar sin internet, contra una página local que imita lo que usa claude.ai.
+            applicationIdSuffix ".prueba"
+            buildConfigField "String", "HOME", "\"http://localhost:8000/\""
+        }
+        release { signingConfig signingConfigs.release }
+    }
+    lint { disable "ExpiredTargetSdkVersion" }
+}
+
+dependencies {
+    implementation "androidx.webkit:webkit:1.12.1"
+}
+
+android.testOptions.unitTests.includeAndroidResources = true
+dependencies {
+    testImplementation "junit:junit:4.13.2"
+    testImplementation "org.robolectric:robolectric:4.14.1"
+}
+android.testOptions.unitTests.all {
+    systemProperty "robolectric.dependency.repo.url", "https://maven-central.storage-download.googleapis.com/maven2"
+    testLogging { events "passed", "failed"; exceptionFormat "full" }
+}
