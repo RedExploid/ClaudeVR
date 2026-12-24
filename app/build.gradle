@@ -3,14 +3,14 @@ plugins {
 }
 
 android {
-    namespace "app.atajo.claude"
+    namespace "app.ventanal.quest"
     compileSdk 36
     defaultConfig {
-        applicationId "app.atajo.claude"
+        applicationId "app.ventanal.quest"
         minSdk 32
         targetSdk 34
-        versionCode 2
-        versionName "2.0"
+        versionCode 1
+        versionName "1.0"
         buildConfigField "String", "HOME", "\"https://claude.ai/new\""
     }
     compileOptions {

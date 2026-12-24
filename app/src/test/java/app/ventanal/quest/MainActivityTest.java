@@ -1,4 +1,4 @@
-package app.atajo.claude;
+package app.ventanal.quest;
 
 import static org.junit.Assert.assertArrayEquals;
 import static org.junit.Assert.assertEquals;

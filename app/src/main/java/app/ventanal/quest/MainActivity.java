@@ -1,4 +1,4 @@
-package app.atajo.claude;
+package app.ventanal.quest;
 
 import android.Manifest;
 import android.app.Activity;
@@ -65,7 +65,7 @@ public final class MainActivity extends Activity {
               };
               const save = (a) => {
                 if (!a || !a.hasAttribute('download') || !/^(blob|data):/.test(a.href)) return false;
-                const name = a.download || 'claude';
+                const name = a.download || 'ventanal';
                 const content = blobs.has(a.href) ? Promise.resolve(blobs.get(a.href)) : fetch(a.href).then((r) => r.blob());
                 content.then((blob) => {
                   const reader = new FileReader();
@@ -94,7 +94,7 @@ public final class MainActivity extends Activity {
         try {
             createWeb();
         } catch (RuntimeException e) {
-            Log.e("Claude", "Sin WebView", e);
+            Log.e("Ventanal", "Sin WebView", e);
             new AlertDialog.Builder(this)
                     .setMessage("Este visor no tiene el componente web de Android. Actualiza el visor y vuelve a abrir la app.")
                     .setPositiveButton("Cerrar", (dialog, which) -> finish())
@@ -305,7 +305,7 @@ public final class MainActivity extends Activity {
             byte[] bytes = Base64.decode(file.getString("data"), Base64.DEFAULT);
             save(file.getString("name"), file.getString("type"), out -> out.write(bytes));
         } catch (JSONException | IllegalArgumentException e) {
-            Log.e("Claude", "Descarga", e);
+            Log.e("Ventanal", "Descarga", e);
             say("No se pudo guardar el archivo.");
         }
     }
@@ -347,7 +347,7 @@ public final class MainActivity extends Activity {
             resolver.update(target, values, null, null);
             say("Guardado en Descargas: " + name);
         } catch (IOException | RuntimeException e) {
-            Log.e("Claude", "Descarga", e);
+            Log.e("Ventanal", "Descarga", e);
             if (target != null) resolver.delete(target, null, null);
             say("No se pudo guardar el archivo.");
         }

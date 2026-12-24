@@ -1,8 +1,8 @@
-# ClaudeVR
+# Ventanal
 
 App para Meta Quest que abre [claude.ai](https://claude.ai) en su propia ventana, sin pasar por el navegador ni necesitar un PC.
 
-> **App no oficial.** No está hecha, respaldada ni revisada por Anthropic. «Claude» es una marca de Anthropic. La app solo muestra la web oficial: necesitas tu propia cuenta y se aplican sus condiciones.
+> **App no oficial.** No está hecha, respaldada ni revisada por Anthropic. «Claude» es una marca de Anthropic y aquí solo se menciona para decir qué web abre. La app solo muestra la web oficial: necesitas tu propia cuenta y se aplican sus condiciones.
 
 ## Qué hace
 
@@ -15,11 +15,13 @@ La app no tiene servidor propio ni recopila datos. La sesión se guarda en el vi
 ## Instalar
 
 1. Activa el [modo desarrollador](https://developers.meta.com/vr/documentation/android-apps/enable-developer-mode/) del visor.
-2. Descarga `Claude-Quest.apk` desde [este enlace](https://github.com/RedExploid/ClaudeVR/raw/main/Claude-Quest.apk).
-3. Abre el archivo descargado en el visor y pulsa «Instalar»: el instalador de paquetes del propio visor es suficiente. También puedes hacerlo desde un PC con `adb install Claude-Quest.apk`.
-4. Ábrelo desde la biblioteca, en «Orígenes desconocidos». Se llama «Claude».
+2. Descarga `Ventanal.apk` desde [este enlace](../../raw/main/Ventanal.apk).
+3. Abre el archivo descargado en el visor y pulsa «Instalar»: el instalador de paquetes del propio visor es suficiente. También puedes hacerlo desde un PC con `adb install Ventanal.apk`.
+4. Ábrelo desde la biblioteca, en «Orígenes desconocidos». Se llama «Ventanal».
 
 Está pensado para Quest 3. El manifiesto también incluye Quest 2, Quest Pro y Quest 3S, donde no se ha probado.
+
+Si tenías la versión anterior, llamada «Claude», desinstálala: Ventanal se instala como una app distinta y tendrás que volver a iniciar sesión.
 
 ## Iniciar sesión
 

@@ -11,5 +11,5 @@ dependencyResolutionManagement {
         maven { url "https://maven-central.storage-download.googleapis.com/maven2" }
     }
 }
-rootProject.name = "abrir-claude"
+rootProject.name = "ventanal"
 include ":app"
