@@ -16,7 +16,7 @@ La app no tiene servidor propio ni recopila datos. La sesión se guarda en el vi
 
 1. Activa el [modo desarrollador](https://developers.meta.com/vr/documentation/android-apps/enable-developer-mode/) del visor.
 2. Descarga `Claude-Quest.apk` desde [este enlace](https://github.com/RedExploid/ClaudeVR/raw/main/Claude-Quest.apk).
-3. Instálalo desde el propio visor con un gestor de archivos como AnExplorer o Mobile VR Station, o desde un PC con `adb install Claude-Quest.apk`.
+3. Abre el archivo descargado en el visor y pulsa «Instalar»: el instalador de paquetes del propio visor es suficiente. También puedes hacerlo desde un PC con `adb install Claude-Quest.apk`.
 4. Ábrelo desde la biblioteca, en «Orígenes desconocidos». Se llama «Claude».
 
 Está pensado para Quest 3. El manifiesto también incluye Quest 2, Quest Pro y Quest 3S, donde no se ha probado.
